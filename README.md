@@ -16,10 +16,12 @@ Martin Schoeberl, DTU Compute
 ## Course Info
 
 This repo is the website for the 3 weeks course at DTU on
-designing a RISC-V microprocessor, containing lab material. 
+designing a RISC-V microprocessor, containing lab material.
 
-The course will be in building 324, room 070 and will start on
-Monday 5th of January 2026 at 10:00.
+[02114 Design of a RISC-V Microprocessor](https://kurser.dtu.dk/course/02114)
+
+The course will be in building 325, room 017 and will start on
+Monday 4th of January 2027 at 10:00.
 
 See the `Makefile` for the hardware and test targets.
 
